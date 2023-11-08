@@ -1,6 +1,4 @@
-Welcome to the INNOLAB-1 wiki!
-
-- Auf der rechten Seite gibts die Pages (z.B. die Docker Anleitung für den Beginn dieses Projekts).
+Auf der rechten Seite gibts die Pages (z.B. die Docker Anleitung für den Beginn dieses Projekts).
 
 ## Links
 
